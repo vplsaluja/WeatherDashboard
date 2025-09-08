@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_KEY = "fb341d0c1bb88ed3f8477849fc437f20";
+const API_KEY = "API_KEY_TO_PUT_HERE";
 
 export async function fetchWeather(lat: number, long: number) {
     const url = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${long}&appid=${API_KEY}&units=metric`
